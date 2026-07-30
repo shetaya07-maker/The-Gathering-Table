@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>احجز طاولة | The Gathering Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="navbar">
+    <div class="logo">The Gathering Table<span class="dot">.</span></div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">المنيو</a>
+      <a href="reservation.html" class="active">احجز طاولة</a>
+      <a href="order.html">اطلب أونلاين</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- هيدر الصفحة -->
+  <section class="page-hero">
+    <img src="images/222222222222222222222.jpeg" alt="حجز طاولة">
+    <div class="page-hero-content">
+      <h1>احجز طاولة</h1>
+      <p class="breadcrumb"><a href="index.html">الرئيسية</a> / <span>احجز طاولة</span></p>
+    </div>
+  </section>
+
+  <!-- فورم الحجز -->
+  <section class="form-section">
+    <div class="form-layout">
+
+      <div>
+        <div class="form-side">
+          <img src="images/55555555555555555555555.jpeg" alt="طاولة The Gathering Table">
+        </div>
+        <div class="info-card">
+          <div>
+            <span class="label">مواعيد العمل</span>
+            <span>يوميًا من 1 ظهرًا لـ 1 بعد نص الليل</span>
+          </div>
+          <div>
+            <span class="label">تليفون الحجز</span>
+            <span>01000000000</span>
+          </div>
+          <div>
+            <span class="label">ملحوظة</span>
+            <span>للمجموعات أكتر من 10 أفراد، يفضل تتصل بينا مباشرة</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="reservationForm">
+        <p class="eyebrow">تفاصيل الحجز</p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">الاسم بالكامل</label>
+            <input type="text" id="name" placeholder="اكتب اسمك" required>
+          </div>
+          <div class="field">
+            <label for="phone">رقم التليفون</label>
+            <input type="tel" id="phone" placeholder="01xxxxxxxxx" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" placeholder="example@email.com">
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="date">تاريخ الحجز</label>
+            <input type="date" id="date" required>
+          </div>
+          <div class="field">
+            <label for="time">الميعاد</label>
+            <input type="time" id="time" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>عدد المقاعد</label>
+            <div class="seat-stepper">
+              <button type="button" id="seatMinus">−</button>
+              <span id="seatCount">2</span>
+              <button type="button" id="seatPlus">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="occasion">المناسبة (اختياري)</label>
+            <select id="occasion">
+              <option value="">من غير مناسبة</option>
+              <option value="birthday">عيد ميلاد</option>
+              <option value="anniversary">عيد زواج</option>
+              <option value="business">اجتماع عمل</option>
+              <option value="other">تانى</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="notes">ملاحظات إضافية</label>
+          <textarea id="notes" placeholder="أي طلبات خاصة أو حساسية من أكل معين..."></textarea>
+        </div>
+
+        <input type="hidden" id="seatsHidden" name="seats" value="2">
+
+        <button type="submit" class="btn btn-primary submit-btn">تأكيد الحجز</button>
+        <p class="form-note" id="formNote">هيوصلك تأكيد الحجز على رقم التليفون خلال دقايق</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="logo">The Gathering Table<span class="dot">.</span></div>
+        <p>طاولة بتجمع كل المطابخ في مكان واحد، بأجود المكونات وطعم مايتنساش.</p>
+      </div>
+      <div class="footer-col">
+        <span class="label">روابط</span>
+        <a href="menu.html">المنيو</a>
+        <a href="reservation.html">احجز طاولة</a>
+        <a href="order.html">اطلب أونلاين</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+      <div class="footer-col">
+        <span class="label">تواصل معنا</span>
+        <span>شارع النيل، دمياط</span>
+        <span>01000000000</span>
+        <span>contact@gatheringtable.com</span>
+      </div>
+    </div>
+    <p class="copyright">© 2026 The Gathering Table. جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    var seatCount = 2;
+    var seatCountEl = document.getElementById('seatCount');
+    var seatsHidden = document.getElementById('seatsHidden');
+
+    document.getElementById('seatPlus').addEventListener('click', function () {
+      if (seatCount < 20) {
+        seatCount++;
+        seatCountEl.textContent = seatCount;
+        seatsHidden.value = seatCount;
+      }
+    });
+
+    document.getElementById('seatMinus').addEventListener('click', function () {
+      if (seatCount > 1) {
+        seatCount--;
+        seatCountEl.textContent = seatCount;
+        seatsHidden.value = seatCount;
+      }
+    });
+
+    document.getElementById('reservationForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value || 'صاحبنا';
+      var date = document.getElementById('date').value;
+      var time = document.getElementById('time').value;
+      document.getElementById('formNote').textContent =
+        'تم استلام حجزك يا ' + name + '! طاولة لـ ' + seatCount + ' أفراد يوم ' + date + ' الساعة ' + time + '. (هذا نموذج عرض تجريبي، لازم ربط الفورم بسيرفر حقيقي لإرسال الحجز فعليًا)';
+      document.getElementById('formNote').style.color = '#cda45e';
+    });
+  </script>
+
+</body>
+</html>

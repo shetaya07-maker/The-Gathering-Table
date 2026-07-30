@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا | The Gathering Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="navbar">
+    <div class="logo">The Gathering Table<span class="dot">.</span></div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">المنيو</a>
+      <a href="reservation.html">احجز طاولة</a>
+      <a href="order.html">اطلب أونلاين</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- هيدر الصفحة -->
+  <section class="page-hero">
+    <img src="images/222222222222222222222.jpeg" alt="تواصل معنا">
+    <div class="page-hero-content">
+      <h1>تواصل معنا</h1>
+      <p class="breadcrumb"><a href="index.html">الرئيسية</a> / <span>تواصل معنا</span></p>
+    </div>
+  </section>
+
+  <!-- الفورم -->
+  <section class="form-section">
+    <div class="form-layout">
+
+      <div>
+        <div class="form-side">
+          <img src="images/4444444444444444444444444.jpeg" alt="The Gathering Table">
+        </div>
+        <div class="info-card">
+          <div>
+            <span class="label">العنوان</span>
+            <span>شارع النيل، دمياط</span>
+          </div>
+          <div>
+            <span class="label">تليفون</span>
+            <span>01000000000</span>
+          </div>
+          <div>
+            <span class="label">إيميل</span>
+            <span>contact@gatheringtable.com</span>
+          </div>
+          <div>
+            <span class="label">مواعيد العمل</span>
+            <span>يوميًا من 1 ظهرًا لـ 1 بعد نص الليل</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm">
+        <p class="eyebrow">ابعتلنا رسالة</p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="cname">الاسم</label>
+            <input type="text" id="cname" placeholder="اكتب اسمك" required>
+          </div>
+          <div class="field">
+            <label for="cphone">رقم التليفون</label>
+            <input type="tel" id="cphone" placeholder="01xxxxxxxxx" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="cemail">البريد الإلكتروني</label>
+          <input type="email" id="cemail" placeholder="example@email.com">
+        </div>
+
+        <div class="field">
+          <label for="csubject">الموضوع</label>
+          <select id="csubject">
+            <option value="general">استفسار عام</option>
+            <option value="feedback">رأي أو اقتراح</option>
+            <option value="complaint">شكوى</option>
+            <option value="catering">تنظيم مناسبة / كاترينج</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="cmessage">رسالتك</label>
+          <textarea id="cmessage" placeholder="اكتب رسالتك هنا..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">ابعت الرسالة</button>
+        <p class="form-note" id="contactNote">هنرد عليك خلال 24 ساعة</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="logo">The Gathering Table<span class="dot">.</span></div>
+        <p>طاولة بتجمع كل المطابخ في مكان واحد، بأجود المكونات وطعم مايتنساش.</p>
+      </div>
+      <div class="footer-col">
+        <span class="label">روابط</span>
+        <a href="menu.html">المنيو</a>
+        <a href="reservation.html">احجز طاولة</a>
+        <a href="order.html">اطلب أونلاين</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+      <div class="footer-col">
+        <span class="label">تواصل معنا</span>
+        <span>شارع النيل، دمياط</span>
+        <span>01000000000</span>
+        <span>contact@gatheringtable.com</span>
+      </div>
+    </div>
+    <p class="copyright">© 2026 The Gathering Table. جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('cname').value || 'صاحبنا';
+      var note = document.getElementById('contactNote');
+      note.textContent = 'شكرًا يا ' + name + '! رسالتك وصلت وهنتواصل معاك قريب. (نموذج تجريبي، لازم ربط الفورم بسيرفر حقيقي لإرسال الرسالة فعليًا)';
+      note.style.color = '#cda45e';
+    });
+  </script>
+
+</body>
+</html>

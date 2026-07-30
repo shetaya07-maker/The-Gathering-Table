@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اطلب أونلاين | The Gathering Table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="navbar">
+    <div class="logo">The Gathering Table<span class="dot">.</span></div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">المنيو</a>
+      <a href="reservation.html">احجز طاولة</a>
+      <a href="order.html" class="active">اطلب أونلاين</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- هيدر الصفحة -->
+  <section class="page-hero">
+    <img src="images/222222222222222222222.jpeg"اطلب أونلاين">
+    <div class="page-hero-content">
+      <h1>اطلب أونلاين</h1>
+      <p class="breadcrumb"><a href="index.html">الرئيسية</a> / <span>اطلب أونلاين</span></p>
+    </div>
+  </section>
+
+  <!-- الطلب -->
+  <section class="order-layout">
+
+    <div class="order-list" id="orderList">
+
+      <div class="order-card" data-price="420">
+        <img src="images/لحم4.jpeg" alt="سيخ لحمة مشوي">
+        <div>
+          <h3>سيخ لحمة مشوي</h3>
+          <span class="price">450</span>
+        </div>
+        <div class="qty-stepper">
+          <button type="button" class="qty-minus">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus">+</button>
+        </div>
+      </div>
+    
+      <div class="order-card" data-price="280">
+        <img src="images/برجر4.jpeg" alt="برجر تشيز بيكون">
+        <div>
+          <h3>برجر تشيز بيكون</h3>
+          <span class="price">280</span>
+        </div>
+        <div class="qty-stepper">
+          <button type="button" class="qty-minus">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus">+</button>
+        </div>
+      </div>
+
+      <div class="order-card" data-price="480">
+        <img src="images/بيتزا3JT.jpeg" alt="بيتزا مشكل">
+        <div>
+          <h3>بيتزا مشكل</h3>
+          <span class="price">480</span>
+        </div>
+        <div class="qty-stepper">
+          <button type="button" class="qty-minus">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus">+</button>
+        </div>
+      </div>
+
+      <div class="order-card" data-price="320">
+        <img src="images/سمك.jpeg"سمك مشوي بالخضار">
+        <div>
+          <h3>سمك مشوي بالخضار</h3>
+          <span class="price">320</span>
+        </div>
+        <div class="qty-stepper">
+          <button type="button" class="qty-minus">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus">+</button>
+        </div>
+      </div>
+
+      <div class="order-card" data-price="850">
+        <img src="images/كفته.jpeg" alt="لحمة بالصوص الكوري">
+        <div>
+          <h3>لحمةبالتوابل الخاصه </h3>
+          <span class="price">850</span>
+        </div>
+        <div class="qty-stepper">
+          <button type="button" class="qty-minus">−</button>
+          <span class="qty-value">0</span>
+          <button type="button" class="qty-plus">+</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ملخص الطلب والدفع -->
+    <div class="summary-card">
+      <h3>ملخص الطلب</h3>
+
+      <div class="summary-row">
+        <span>عدد الأصناف</span>
+        <span id="itemCount">0</span>
+      </div>
+      <div class="summary-row">
+        <span>الإجمالي الفرعي</span>
+        <span id="subtotal">0 ج.م</span>
+      </div>
+      <div class="summary-row">
+        <span>التوصيل</span>
+        <span id="deliveryFee">25 ج.م</span>
+      </div>
+      <div class="summary-row total">
+        <span>الإجمالي</span>
+        <span class="amount" id="totalAmount">0 ج.م</span>
+      </div>
+
+      <p class="eyebrow" style="margin-top:26px;">طريقة الدفع</p>
+      <div class="payment-methods">
+        <label class="payment-option">
+          <input type="radio" name="payment" value="cash" checked>
+          الدفع عند الاستلام
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="payment" value="card">
+          بطاقة ائتمان / خصم
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="payment" value="wallet">
+          محفظة إلكترونية
+        </label>
+      </div>
+
+      <button class="btn btn-primary submit-btn" id="payBtn" style="width:100%; text-align:center;">
+        ادفع الآن
+      </button>
+      <p class="form-note" id="payNote">هذا نموذج عرض تجريبي — لازم ربط بوابة دفع حقيقية لإتمام عملية دفع فعلية</p>
+    </div>
+
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="logo">The Gathering Table<span class="dot">.</span></div>
+        <p>طاولة بتجمع كل المطابخ في مكان واحد، بأجود المكونات وطعم مايتنساش.</p>
+      </div>
+      <div class="footer-col">
+        <span class="label">روابط</span>
+        <a href="menu.html">المنيو</a>
+        <a href="reservation.html">احجز طاولة</a>
+        <a href="order.html">اطلب أونلاين</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+      <div class="footer-col">
+        <span class="label">تواصل معنا</span>
+        <span>شارع النيل، دمياط</span>
+        <span>01000000000</span>
+        <span>contact@gatheringtable.com</span>
+      </div>
+    </div>
+    <p class="copyright">© 2026 The Gathering Table. جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    var cards = document.querySelectorAll('.order-card');
+    var deliveryFee = 25;
+
+    function updateSummary() {
+      var itemCount = 0;
+      var subtotal = 0;
+
+      cards.forEach(function (card) {
+        var qty = parseInt(card.querySelector('.qty-value').textContent, 10);
+        var price = parseInt(card.getAttribute('data-price'), 10);
+        itemCount += qty;
+        subtotal += qty * price;
+      });
+
+      document.getElementById('itemCount').textContent = itemCount;
+      document.getElementById('subtotal').textContent = subtotal + ' ج.م';
+
+      var total = itemCount > 0 ? subtotal + deliveryFee : 0;
+      document.getElementById('deliveryFee').textContent = (itemCount > 0 ? deliveryFee : 0) + ' ج.م';
+      document.getElementById('totalAmount').textContent = total + ' ج.م';
+    }
+
+    cards.forEach(function (card) {
+      var qtyEl = card.querySelector('.qty-value');
+
+      card.querySelector('.qty-plus').addEventListener('click', function () {
+        qtyEl.textContent = parseInt(qtyEl.textContent, 10) + 1;
+        updateSummary();
+      });
+
+      card.querySelector('.qty-minus').addEventListener('click', function () {
+        var current = parseInt(qtyEl.textContent, 10);
+        if (current > 0) {
+          qtyEl.textContent = current - 1;
+          updateSummary();
+        }
+      });
+    });
+
+    document.getElementById('payBtn').addEventListener('click', function () {
+      var total = document.getElementById('totalAmount').textContent;
+      var note = document.getElementById('payNote');
+      if (total === '0 ج.م') {
+        note.textContent = 'اختار صنف واحد على الأقل قبل الدفع';
+        note.style.color = '#e3591c';
+      } else {
+        note.textContent = 'تم إرسال طلبك بنجاح! الإجمالي ' + total + '. (نموذج تجريبي، لازم ربط بوابة دفع حقيقية)';
+        note.style.color = '#cda45e';
+      }
+    });
+  </script>
+
+</body>
+</html>
